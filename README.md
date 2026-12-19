@@ -131,4 +131,4 @@ The observations are based on the financial data and calculations available in t
 
 **Academic Level:** First-Year MBA
 
-**Skills:** Financial Analysis | Excel | Financial Ratios | DuPont Analysis | Python | Pandas | Data Visualisation
+**Skills:** Financial Analysis | Excel | Financial Ratios | DuPont Analysis | Data Visualisation
